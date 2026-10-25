@@ -2,7 +2,7 @@
 
 I'm a student at the University of Waterloo interested in Machine Learning, Data Science, and Applied Mathematics. I am currently looking for co-ops for W27. You can email me at kairavtupil@gmail.com or kmtupil@uwaterloo.ca.
 
-[![Website](https://img.shields.io/badge/Website-kairavt.github.io-a8322a?style=for-the-badge)](https://kairavt.github.io)
+[![My Website](https://img.shields.io/badge/My_Website-a8322a?style=for-the-badge)](https://kairavt.github.io)
 
 ## About me
 - Currently in my 2A term, double majoring in Applied Mathematics (Machine Learning Specialization) and Statistics
@@ -23,7 +23,6 @@ I'm a student at the University of Waterloo interested in Machine Learning, Data
 - [Earshot](https://github.com/alexanderli07/earshot): Wearable sleeve to detect alerts for hard-of-hearing individuals
 
 ## Links
-- [Website](https://kairavt.github.io)
 - [LinkedIn](https://linkedin.com/in/kairav-tupil)
 - [Instagram](https://www.instagram.com/kairav._t)
 
