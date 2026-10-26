@@ -9,7 +9,7 @@ I'm a student at the University of Waterloo interested in Machine Learning, Data
 - Aiming to work in ML research for my upcoming co-ops and my career
 
 ## Experience
-- Currently doing ML research @ WAT.ai
+- Currently doing ML research @ WAT.ai: Measuing the attacking value of off-ball movement in soccer
 - AI Developer Co-op @ Compass Group during S26
 
 ## What I'm working on
