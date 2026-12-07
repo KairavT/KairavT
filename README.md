@@ -1,6 +1,6 @@
 # Kairav Tupil
 
-I'm a student at the University of Waterloo interested in Machine Learning, Data Science, and Applied Mathematics. I am currently looking for co-ops for W27. You can email me at kairavtupil@gmail.com or kmtupil@uwaterloo.ca.
+I'm a student at the University of Waterloo interested in Machine Learning, Data Science, and Applied Mathematics. I am currently looking for co-ops for S27. You can email me at kairavtupil@gmail.com or kmtupil@uwaterloo.ca.
 
 [![My Website](https://img.shields.io/badge/My_Website-a8322a?style=for-the-badge)](https://kairavt.github.io)
 
